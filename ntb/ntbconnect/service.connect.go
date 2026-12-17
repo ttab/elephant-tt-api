@@ -84,12 +84,14 @@ func NewMetadataClient(httpClient connect.HTTPClient, baseURL string, opts ...co
 			httpClient,
 			baseURL+MetadataGetAssignmentProcedure,
 			connect.WithSchema(metadataMethods.ByName("GetAssignment")),
+			connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 			connect.WithClientOptions(opts...),
 		),
 		listAssignments: connect.NewClient[ntb.ListAssignmentsRequest, ntb.ListAssignmentsResponse](
 			httpClient,
 			baseURL+MetadataListAssignmentsProcedure,
 			connect.WithSchema(metadataMethods.ByName("ListAssignments")),
+			connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 			connect.WithClientOptions(opts...),
 		),
 	}
@@ -130,12 +132,14 @@ func NewMetadataHandler(svc MetadataHandler, opts ...connect.HandlerOption) (str
 		MetadataGetAssignmentProcedure,
 		svc.GetAssignment,
 		connect.WithSchema(metadataMethods.ByName("GetAssignment")),
+		connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 		connect.WithHandlerOptions(opts...),
 	)
 	metadataListAssignmentsHandler := connect.NewUnaryHandler(
 		MetadataListAssignmentsProcedure,
 		svc.ListAssignments,
 		connect.WithSchema(metadataMethods.ByName("ListAssignments")),
+		connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 		connect.WithHandlerOptions(opts...),
 	)
 	return "/ttab.ntb.Metadata/", http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
@@ -186,18 +190,21 @@ func NewMediaClient(httpClient connect.HTTPClient, baseURL string, opts ...conne
 			httpClient,
 			baseURL+MediaSearchProcedure,
 			connect.WithSchema(mediaMethods.ByName("Search")),
+			connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 			connect.WithClientOptions(opts...),
 		),
 		getItem: connect.NewClient[ntb.GetItemRequest, ntb.GetItemResponse](
 			httpClient,
 			baseURL+MediaGetItemProcedure,
 			connect.WithSchema(mediaMethods.ByName("GetItem")),
+			connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 			connect.WithClientOptions(opts...),
 		),
 		getSortFields: connect.NewClient[ntb.GetSortFieldsRequest, ntb.GetSortFieldsResponse](
 			httpClient,
 			baseURL+MediaGetSortFieldsProcedure,
 			connect.WithSchema(mediaMethods.ByName("GetSortFields")),
+			connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 			connect.WithClientOptions(opts...),
 		),
 	}
@@ -246,18 +253,21 @@ func NewMediaHandler(svc MediaHandler, opts ...connect.HandlerOption) (string, h
 		MediaSearchProcedure,
 		svc.Search,
 		connect.WithSchema(mediaMethods.ByName("Search")),
+		connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 		connect.WithHandlerOptions(opts...),
 	)
 	mediaGetItemHandler := connect.NewUnaryHandler(
 		MediaGetItemProcedure,
 		svc.GetItem,
 		connect.WithSchema(mediaMethods.ByName("GetItem")),
+		connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 		connect.WithHandlerOptions(opts...),
 	)
 	mediaGetSortFieldsHandler := connect.NewUnaryHandler(
 		MediaGetSortFieldsProcedure,
 		svc.GetSortFields,
 		connect.WithSchema(mediaMethods.ByName("GetSortFields")),
+		connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 		connect.WithHandlerOptions(opts...),
 	)
 	return "/ttab.ntb.Media/", http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
@@ -323,18 +333,21 @@ func NewNynorskClient(httpClient connect.HTTPClient, baseURL string, opts ...con
 			httpClient,
 			baseURL+NynorskGetLanguagePrefsProcedure,
 			connect.WithSchema(nynorskMethods.ByName("GetLanguagePrefs")),
+			connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 			connect.WithClientOptions(opts...),
 		),
 		getDocumentFormats: connect.NewClient[ntb.GetDocumentFormatsRequest, ntb.GetDocumentFormatsResponse](
 			httpClient,
 			baseURL+NynorskGetDocumentFormatsProcedure,
 			connect.WithSchema(nynorskMethods.ByName("GetDocumentFormats")),
+			connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 			connect.WithClientOptions(opts...),
 		),
 		getPreferenceTemplates: connect.NewClient[ntb.GetPreferenceTemplatesRequest, ntb.GetPreferenceTemplatesResponse](
 			httpClient,
 			baseURL+NynorskGetPreferenceTemplatesProcedure,
 			connect.WithSchema(nynorskMethods.ByName("GetPreferenceTemplates")),
+			connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 			connect.WithClientOptions(opts...),
 		),
 	}
@@ -398,18 +411,21 @@ func NewNynorskHandler(svc NynorskHandler, opts ...connect.HandlerOption) (strin
 		NynorskGetLanguagePrefsProcedure,
 		svc.GetLanguagePrefs,
 		connect.WithSchema(nynorskMethods.ByName("GetLanguagePrefs")),
+		connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 		connect.WithHandlerOptions(opts...),
 	)
 	nynorskGetDocumentFormatsHandler := connect.NewUnaryHandler(
 		NynorskGetDocumentFormatsProcedure,
 		svc.GetDocumentFormats,
 		connect.WithSchema(nynorskMethods.ByName("GetDocumentFormats")),
+		connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 		connect.WithHandlerOptions(opts...),
 	)
 	nynorskGetPreferenceTemplatesHandler := connect.NewUnaryHandler(
 		NynorskGetPreferenceTemplatesProcedure,
 		svc.GetPreferenceTemplates,
 		connect.WithSchema(nynorskMethods.ByName("GetPreferenceTemplates")),
+		connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 		connect.WithHandlerOptions(opts...),
 	)
 	return "/ttab.ntb.Nynorsk/", http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {

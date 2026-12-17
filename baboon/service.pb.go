@@ -3103,26 +3103,26 @@ const file_baboon_service_proto_rawDesc = "" +
 	"\rFRAME_UNKNOWN\x10\x00\x12\x0e\n" +
 	"\n" +
 	"FRAME_TEXT\x10\x01\x12\x0f\n" +
-	"\vFRAME_IMAGE\x10\x022\xf4\x03\n" +
+	"\vFRAME_IMAGE\x10\x022\xf9\x03\n" +
 	"\x06Assets\x12J\n" +
 	"\tStoreFont\x12\x1d.ttab.baboon.StoreFontRequest\x1a\x1e.ttab.baboon.StoreFontResponse\x12G\n" +
-	"\bGetFonts\x12\x1c.ttab.baboon.GetFontsRequest\x1a\x1d.ttab.baboon.GetFontsResponse\x12J\n" +
-	"\tListFonts\x12\x1d.ttab.baboon.ListFontsRequest\x1a\x1e.ttab.baboon.ListFontsResponse\x12M\n" +
+	"\bGetFonts\x12\x1c.ttab.baboon.GetFontsRequest\x1a\x1d.ttab.baboon.GetFontsResponse\x12O\n" +
+	"\tListFonts\x12\x1d.ttab.baboon.ListFontsRequest\x1a\x1e.ttab.baboon.ListFontsResponse\"\x03\x90\x02\x01\x12M\n" +
 	"\n" +
 	"DeleteFont\x12\x1e.ttab.baboon.DeleteFontRequest\x1a\x1f.ttab.baboon.DeleteFontResponse\x12\\\n" +
 	"\x0fStoreICCProfile\x12#.ttab.baboon.StoreICCProfileRequest\x1a$.ttab.baboon.StoreICCProfileResponse\x12\\\n" +
-	"\x0fListICCProfiles\x12#.ttab.baboon.ListICCProfilesRequest\x1a$.ttab.baboon.ListICCProfilesResponse2\xad\a\n" +
+	"\x0fListICCProfiles\x12#.ttab.baboon.ListICCProfilesRequest\x1a$.ttab.baboon.ListICCProfilesResponse2\xbc\a\n" +
 	"\x05Print\x12V\n" +
 	"\rRenderArticle\x12!.ttab.baboon.RenderArticleRequest\x1a\".ttab.baboon.RenderArticleResponse\x12e\n" +
-	"\x12GetEditableArchive\x12&.ttab.baboon.GetEditableArchiveRequest\x1a'.ttab.baboon.GetEditableArchiveResponse\x12V\n" +
-	"\rLayoutPreview\x12!.ttab.baboon.LayoutPreviewRequest\x1a\".ttab.baboon.LayoutPreviewResponse\x12M\n" +
+	"\x12GetEditableArchive\x12&.ttab.baboon.GetEditableArchiveRequest\x1a'.ttab.baboon.GetEditableArchiveResponse\x12[\n" +
+	"\rLayoutPreview\x12!.ttab.baboon.LayoutPreviewRequest\x1a\".ttab.baboon.LayoutPreviewResponse\"\x03\x90\x02\x01\x12M\n" +
 	"\n" +
 	"CreateFlow\x12\x1e.ttab.baboon.CreateFlowRequest\x1a\x1f.ttab.baboon.CreateFlowResponse\x12b\n" +
-	"\x11CopyArticleToFlow\x12%.ttab.baboon.CopyArticleToFlowRequest\x1a&.ttab.baboon.CopyArticleToFlowResponse\x12Y\n" +
-	"\x0eGetScribusInfo\x12\".ttab.baboon.GetScribusInfoRequest\x1a#.ttab.baboon.GetScribusInfoResponse\x12h\n" +
+	"\x11CopyArticleToFlow\x12%.ttab.baboon.CopyArticleToFlowRequest\x1a&.ttab.baboon.CopyArticleToFlowResponse\x12^\n" +
+	"\x0eGetScribusInfo\x12\".ttab.baboon.GetScribusInfoRequest\x1a#.ttab.baboon.GetScribusInfoResponse\"\x03\x90\x02\x01\x12h\n" +
 	"\x13GetRenderedArticles\x12'.ttab.baboon.GetRenderedArticlesRequest\x1a(.ttab.baboon.GetRenderedArticlesResponse\x12V\n" +
-	"\rSetHypenation\x12!.ttab.baboon.SetHypenationRequest\x1a\".ttab.baboon.SetHypenationResponse\x12\\\n" +
-	"\x0fListHypenations\x12#.ttab.baboon.ListHypenationsRequest\x1a$.ttab.baboon.ListHypenationsResponse\x12_\n" +
+	"\rSetHypenation\x12!.ttab.baboon.SetHypenationRequest\x1a\".ttab.baboon.SetHypenationResponse\x12a\n" +
+	"\x0fListHypenations\x12#.ttab.baboon.ListHypenationsRequest\x1a$.ttab.baboon.ListHypenationsResponse\"\x03\x90\x02\x01\x12_\n" +
 	"\x10RemoveHypenation\x12$.ttab.baboon.RemoveHypenationRequest\x1a%.ttab.baboon.RemoveHypenationResponseB(Z&github.com/ttab/elephant-tt-api/baboonb\x06proto3"
 
 var (

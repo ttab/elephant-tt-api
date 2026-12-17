@@ -208,6 +208,14 @@ after bumping the `elephant-api` dependency; the target is idempotent, so a
 To change an API, edit its `service.proto`, regenerate, and commit the proto
 together with the regenerated files.
 
+A method that only reads carries `option idempotency_level =
+NO_SIDE_EFFECTS;`, and clients rely on it to tell reads from writes, so the bar
+is that a call changes nothing a later call by anyone could observe: no stored
+data, lock, server-side cursor, job, message, state in an external system, or
+token or signed URL minted. When in doubt, leave a method unmarked. The option
+also lets the Connect handler of a unary method accept the call over HTTP GET;
+a Connect client only uses GET when it is built with `connect.WithHTTPGet()`.
+
 ## Releasing
 
 A release is a git tag and nothing else — there is no version file and nothing

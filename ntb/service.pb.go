@@ -3256,19 +3256,19 @@ const file_ntb_service_proto_rawDesc = "" +
 	"$LANG_PARAMETER_TRANSLATE_UNSPECIFIED\x10\x00\x12#\n" +
 	"\x1fLANG_PARAMETER_TRANSLATE_ORIGIN\x10\x01\x12 \n" +
 	"\x1cLANG_PARAMETER_TRANSLATE_ALL\x10\x02\x12!\n" +
-	"\x1dLANG_PARAMETER_TRANSLATE_NONE\x10\x032\xb4\x01\n" +
-	"\bMetadata\x12P\n" +
-	"\rGetAssignment\x12\x1e.ttab.ntb.GetAssignmentRequest\x1a\x1f.ttab.ntb.GetAssignmentResponse\x12V\n" +
-	"\x0fListAssignments\x12 .ttab.ntb.ListAssignmentsRequest\x1a!.ttab.ntb.ListAssignmentsResponse2\xd6\x01\n" +
-	"\x05Media\x12;\n" +
-	"\x06Search\x12\x17.ttab.ntb.SearchRequest\x1a\x18.ttab.ntb.SearchResponse\x12>\n" +
-	"\aGetItem\x12\x18.ttab.ntb.GetItemRequest\x1a\x19.ttab.ntb.GetItemResponse\x12P\n" +
-	"\rGetSortFields\x12\x1e.ttab.ntb.GetSortFieldsRequest\x1a\x1f.ttab.ntb.GetSortFieldsResponse2\xf8\x02\n" +
+	"\x1dLANG_PARAMETER_TRANSLATE_NONE\x10\x032\xbe\x01\n" +
+	"\bMetadata\x12U\n" +
+	"\rGetAssignment\x12\x1e.ttab.ntb.GetAssignmentRequest\x1a\x1f.ttab.ntb.GetAssignmentResponse\"\x03\x90\x02\x01\x12[\n" +
+	"\x0fListAssignments\x12 .ttab.ntb.ListAssignmentsRequest\x1a!.ttab.ntb.ListAssignmentsResponse\"\x03\x90\x02\x012\xe5\x01\n" +
+	"\x05Media\x12@\n" +
+	"\x06Search\x12\x17.ttab.ntb.SearchRequest\x1a\x18.ttab.ntb.SearchResponse\"\x03\x90\x02\x01\x12C\n" +
+	"\aGetItem\x12\x18.ttab.ntb.GetItemRequest\x1a\x19.ttab.ntb.GetItemResponse\"\x03\x90\x02\x01\x12U\n" +
+	"\rGetSortFields\x12\x1e.ttab.ntb.GetSortFieldsRequest\x1a\x1f.ttab.ntb.GetSortFieldsResponse\"\x03\x90\x02\x012\x87\x03\n" +
 	"\aNynorsk\x12D\n" +
-	"\tTranslate\x12\x1a.ttab.ntb.TranslateRequest\x1a\x1b.ttab.ntb.TranslateResponse\x12Y\n" +
-	"\x10GetLanguagePrefs\x12!.ttab.ntb.GetLanguagePrefsRequest\x1a\".ttab.ntb.GetLanguagePrefsResponse\x12_\n" +
-	"\x12GetDocumentFormats\x12#.ttab.ntb.GetDocumentFormatsRequest\x1a$.ttab.ntb.GetDocumentFormatsResponse\x12k\n" +
-	"\x16GetPreferenceTemplates\x12'.ttab.ntb.GetPreferenceTemplatesRequest\x1a(.ttab.ntb.GetPreferenceTemplatesResponseB%Z#github.com/ttab/elephant-tt-api/ntbb\x06proto3"
+	"\tTranslate\x12\x1a.ttab.ntb.TranslateRequest\x1a\x1b.ttab.ntb.TranslateResponse\x12^\n" +
+	"\x10GetLanguagePrefs\x12!.ttab.ntb.GetLanguagePrefsRequest\x1a\".ttab.ntb.GetLanguagePrefsResponse\"\x03\x90\x02\x01\x12d\n" +
+	"\x12GetDocumentFormats\x12#.ttab.ntb.GetDocumentFormatsRequest\x1a$.ttab.ntb.GetDocumentFormatsResponse\"\x03\x90\x02\x01\x12p\n" +
+	"\x16GetPreferenceTemplates\x12'.ttab.ntb.GetPreferenceTemplatesRequest\x1a(.ttab.ntb.GetPreferenceTemplatesResponse\"\x03\x90\x02\x01B%Z#github.com/ttab/elephant-tt-api/ntbb\x06proto3"
 
 var (
 	file_ntb_service_proto_rawDescOnce sync.Once

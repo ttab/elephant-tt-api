@@ -108,6 +108,7 @@ func NewAssetsClient(httpClient connect.HTTPClient, baseURL string, opts ...conn
 			httpClient,
 			baseURL+AssetsListFontsProcedure,
 			connect.WithSchema(assetsMethods.ByName("ListFonts")),
+			connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 			connect.WithClientOptions(opts...),
 		),
 		deleteFont: connect.NewClient[baboon.DeleteFontRequest, baboon.DeleteFontResponse](
@@ -204,6 +205,7 @@ func NewAssetsHandler(svc AssetsHandler, opts ...connect.HandlerOption) (string,
 		AssetsListFontsProcedure,
 		svc.ListFonts,
 		connect.WithSchema(assetsMethods.ByName("ListFonts")),
+		connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 		connect.WithHandlerOptions(opts...),
 	)
 	assetsDeleteFontHandler := connect.NewUnaryHandler(
@@ -317,6 +319,7 @@ func NewPrintClient(httpClient connect.HTTPClient, baseURL string, opts ...conne
 			httpClient,
 			baseURL+PrintLayoutPreviewProcedure,
 			connect.WithSchema(printMethods.ByName("LayoutPreview")),
+			connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 			connect.WithClientOptions(opts...),
 		),
 		createFlow: connect.NewClient[baboon.CreateFlowRequest, baboon.CreateFlowResponse](
@@ -335,6 +338,7 @@ func NewPrintClient(httpClient connect.HTTPClient, baseURL string, opts ...conne
 			httpClient,
 			baseURL+PrintGetScribusInfoProcedure,
 			connect.WithSchema(printMethods.ByName("GetScribusInfo")),
+			connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 			connect.WithClientOptions(opts...),
 		),
 		getRenderedArticles: connect.NewClient[baboon.GetRenderedArticlesRequest, baboon.GetRenderedArticlesResponse](
@@ -353,6 +357,7 @@ func NewPrintClient(httpClient connect.HTTPClient, baseURL string, opts ...conne
 			httpClient,
 			baseURL+PrintListHypenationsProcedure,
 			connect.WithSchema(printMethods.ByName("ListHypenations")),
+			connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 			connect.WithClientOptions(opts...),
 		),
 		removeHypenation: connect.NewClient[baboon.RemoveHypenationRequest, baboon.RemoveHypenationResponse](
@@ -470,6 +475,7 @@ func NewPrintHandler(svc PrintHandler, opts ...connect.HandlerOption) (string, h
 		PrintLayoutPreviewProcedure,
 		svc.LayoutPreview,
 		connect.WithSchema(printMethods.ByName("LayoutPreview")),
+		connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 		connect.WithHandlerOptions(opts...),
 	)
 	printCreateFlowHandler := connect.NewUnaryHandler(
@@ -488,6 +494,7 @@ func NewPrintHandler(svc PrintHandler, opts ...connect.HandlerOption) (string, h
 		PrintGetScribusInfoProcedure,
 		svc.GetScribusInfo,
 		connect.WithSchema(printMethods.ByName("GetScribusInfo")),
+		connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 		connect.WithHandlerOptions(opts...),
 	)
 	printGetRenderedArticlesHandler := connect.NewUnaryHandler(
@@ -506,6 +513,7 @@ func NewPrintHandler(svc PrintHandler, opts ...connect.HandlerOption) (string, h
 		PrintListHypenationsProcedure,
 		svc.ListHypenations,
 		connect.WithSchema(printMethods.ByName("ListHypenations")),
+		connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 		connect.WithHandlerOptions(opts...),
 	)
 	printRemoveHypenationHandler := connect.NewUnaryHandler(

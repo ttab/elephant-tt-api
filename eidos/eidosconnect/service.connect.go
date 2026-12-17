@@ -64,6 +64,7 @@ func NewTaggerClient(httpClient connect.HTTPClient, baseURL string, opts ...conn
 			httpClient,
 			baseURL+TaggerAnalyseDocumentProcedure,
 			connect.WithSchema(taggerMethods.ByName("AnalyseDocument")),
+			connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 			connect.WithClientOptions(opts...),
 		),
 		registerUsage: connect.NewClient[eidos.RegisterUsageRequest, eidos.RegisterUsageResponse](
@@ -112,6 +113,7 @@ func NewTaggerHandler(svc TaggerHandler, opts ...connect.HandlerOption) (string,
 		TaggerAnalyseDocumentProcedure,
 		svc.AnalyseDocument,
 		connect.WithSchema(taggerMethods.ByName("AnalyseDocument")),
+		connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 		connect.WithHandlerOptions(opts...),
 	)
 	taggerRegisterUsageHandler := connect.NewUnaryHandler(

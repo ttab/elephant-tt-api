@@ -578,9 +578,9 @@ const file_ttab_wires_v1_service_proto_rawDesc = "" +
 	"\bFeedType\x12\x19\n" +
 	"\x15FEED_TYPE_UNSPECIFIED\x10\x00\x12\x15\n" +
 	"\x11FEED_TYPE_ARTICLE\x10\x01\x12\x1a\n" +
-	"\x16FEED_TYPE_PRESSRELEASE\x10\x022\x8c\x02\n" +
-	"\x0eRssFeedService\x12T\n" +
-	"\vGetAllFeeds\x12!.ttab.wires.v1.GetAllFeedsRequest\x1a\".ttab.wires.v1.GetAllFeedsResponse\x12Q\n" +
+	"\x16FEED_TYPE_PRESSRELEASE\x10\x022\x91\x02\n" +
+	"\x0eRssFeedService\x12Y\n" +
+	"\vGetAllFeeds\x12!.ttab.wires.v1.GetAllFeedsRequest\x1a\".ttab.wires.v1.GetAllFeedsResponse\"\x03\x90\x02\x01\x12Q\n" +
 	"\n" +
 	"UpdateFeed\x12 .ttab.wires.v1.UpdateFeedRequest\x1a!.ttab.wires.v1.UpdateFeedResponse\x12Q\n" +
 	"\n" +

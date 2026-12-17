@@ -5,7 +5,9 @@ package ttab.wires.v1;
 option go_package = "github.com/ttab/elephant-tt-api/ttab/wires/v1;wiresv1";
 
 service RssFeedService {
-  rpc GetAllFeeds(GetAllFeedsRequest) returns (GetAllFeedsResponse);
+  rpc GetAllFeeds(GetAllFeedsRequest) returns (GetAllFeedsResponse) {
+    option idempotency_level = NO_SIDE_EFFECTS;
+  }
   rpc UpdateFeed(UpdateFeedRequest) returns (UpdateFeedResponse);
   rpc DeleteFeed(DeleteFeedRequest) returns (DeleteFeedResponse);
 }

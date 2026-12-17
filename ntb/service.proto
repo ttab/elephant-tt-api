@@ -7,19 +7,29 @@ option go_package = "github.com/ttab/elephant-tt-api/ntb";
 // Metadata service for retrieving assignment metadata.
 service Metadata {
   // GetAssignment returns metadata for a specific assignment.
-  rpc GetAssignment(GetAssignmentRequest) returns (GetAssignmentResponse);
+  rpc GetAssignment(GetAssignmentRequest) returns (GetAssignmentResponse) {
+    option idempotency_level = NO_SIDE_EFFECTS;
+  }
   // ListAssignments returns metadata for all assignments.
-  rpc ListAssignments(ListAssignmentsRequest) returns (ListAssignmentsResponse);
+  rpc ListAssignments(ListAssignmentsRequest) returns (ListAssignmentsResponse) {
+    option idempotency_level = NO_SIDE_EFFECTS;
+  }
 }
 
 // Media service for interacting with the NTB media manager archive. Experimental.
 service Media {
   // Search in a media archive.
-  rpc Search(SearchRequest) returns (SearchResponse);
+  rpc Search(SearchRequest) returns (SearchResponse) {
+    option idempotency_level = NO_SIDE_EFFECTS;
+  }
   // GetItem fetches a single media item.
-  rpc GetItem(GetItemRequest) returns (GetItemResponse);
+  rpc GetItem(GetItemRequest) returns (GetItemResponse) {
+    option idempotency_level = NO_SIDE_EFFECTS;
+  }
   // GetSortFields returns the available sort fields.
-  rpc GetSortFields(GetSortFieldsRequest) returns (GetSortFieldsResponse);
+  rpc GetSortFields(GetSortFieldsRequest) returns (GetSortFieldsResponse) {
+    option idempotency_level = NO_SIDE_EFFECTS;
+  }
 }
 
 // Nynorsk service for translating documents using Nynorskroboten.
@@ -27,12 +37,18 @@ service Nynorsk {
   // Translate translates a document between Scandinavian languages.
   rpc Translate(TranslateRequest) returns (TranslateResponse);
   // GetLanguagePrefs returns the available optional language forms.
-  rpc GetLanguagePrefs(GetLanguagePrefsRequest) returns (GetLanguagePrefsResponse);
+  rpc GetLanguagePrefs(GetLanguagePrefsRequest) returns (GetLanguagePrefsResponse) {
+    option idempotency_level = NO_SIDE_EFFECTS;
+  }
   // GetDocumentFormats returns the supported document formats.
-  rpc GetDocumentFormats(GetDocumentFormatsRequest) returns (GetDocumentFormatsResponse);
+  rpc GetDocumentFormats(GetDocumentFormatsRequest) returns (GetDocumentFormatsResponse) {
+    option idempotency_level = NO_SIDE_EFFECTS;
+  }
   // GetPreferenceTemplates returns the available preference templates and the
   // language forms they enable.
-  rpc GetPreferenceTemplates(GetPreferenceTemplatesRequest) returns (GetPreferenceTemplatesResponse);
+  rpc GetPreferenceTemplates(GetPreferenceTemplatesRequest) returns (GetPreferenceTemplatesResponse) {
+    option idempotency_level = NO_SIDE_EFFECTS;
+  }
 }
 
 // Metadata Request/Response Messages
