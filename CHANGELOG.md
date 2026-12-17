@@ -4,6 +4,11 @@ Everything from v0.5.0 onwards is documented here; earlier releases are not
 reconstructed. The entries are derived from the release tags, and the linked
 pull requests hold the detail.
 
+## [v0.9.1] - Unreleased
+
+- Dependency upgrades: connect to v1.21.1, elephant-api to v0.35.2 and mage to
+  v0.17.1.
+
 ## [v0.9.0] - 2026-10-19
 
 **Breaking (genai moves to `ttab.intelligence.v1`, native Connect):** the
