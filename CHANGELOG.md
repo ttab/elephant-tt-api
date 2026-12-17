@@ -4,10 +4,10 @@ Everything from v0.5.0 onwards is documented here; earlier releases are not
 reconstructed. The entries are derived from the release tags, and the linked
 pull requests hold the detail.
 
-## [v0.9.1] - Unreleased
+## [v0.9.1] - 2026-12-17
 
-- Dependency upgrades: connect to v1.21.1, elephant-api to v0.35.2 and mage to
-  v0.17.1.
+- Dependency upgrades: connect to v1.21.1, elephant-api to v0.35.3 and mage to
+  v0.17.2. (#45)
 
 ## [v0.9.0] - 2026-10-19
 
