@@ -247,9 +247,9 @@ const file_eidos_service_proto_rawDesc = "" +
 	"\vcontext_uri\x18\x02 \x01(\tR\n" +
 	"contextUri\x12!\n" +
 	"\fentity_uuids\x18\x03 \x03(\tR\ventityUuids\"\x17\n" +
-	"\x15RegisterUsageResponse2\xba\x01\n" +
-	"\x06Tagger\x12Z\n" +
-	"\x0fAnalyseDocument\x12\".ttab.eidos.AnalyseDocumentRequest\x1a#.ttab.eidos.AnalyseDocumentResponse\x12T\n" +
+	"\x15RegisterUsageResponse2\xbf\x01\n" +
+	"\x06Tagger\x12_\n" +
+	"\x0fAnalyseDocument\x12\".ttab.eidos.AnalyseDocumentRequest\x1a#.ttab.eidos.AnalyseDocumentResponse\"\x03\x90\x02\x01\x12T\n" +
 	"\rRegisterUsage\x12 .ttab.eidos.RegisterUsageRequest\x1a!.ttab.eidos.RegisterUsageResponseB'Z%github.com/ttab/elephant-tt-api/eidosb\x06proto3"
 
 var (

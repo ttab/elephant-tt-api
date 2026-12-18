@@ -8,19 +8,31 @@ service Manage {
   // ManualImport re-imports calendar events based on a search query.
   rpc ManualImport(ManualImportRequest) returns (ManualImportResponse);
   // ListSports lists the sports in the import configuration.
-  rpc ListSports(ListSportsRequest) returns (ListSportsResponse);
+  rpc ListSports(ListSportsRequest) returns (ListSportsResponse) {
+    option idempotency_level = NO_SIDE_EFFECTS;
+  }
   // ListCategories lists competition categories, for one sport or for all of
   // them. A category imports nothing of its own, it carries the defaults that
   // new competitions under it are created with.
-  rpc ListCategories(ListCategoriesRequest) returns (ListCategoriesResponse);
+  rpc ListCategories(ListCategoriesRequest) returns (ListCategoriesResponse) {
+    option idempotency_level = NO_SIDE_EFFECTS;
+  }
   // ListCompetitions lists competitions in the import configuration.
-  rpc ListCompetitions(ListCompetitionsRequest) returns (ListCompetitionsResponse);
+  rpc ListCompetitions(ListCompetitionsRequest) returns (ListCompetitionsResponse) {
+    option idempotency_level = NO_SIDE_EFFECTS;
+  }
   // GetSport returns a single sport configuration.
-  rpc GetSport(GetSportRequest) returns (GetSportResponse);
+  rpc GetSport(GetSportRequest) returns (GetSportResponse) {
+    option idempotency_level = NO_SIDE_EFFECTS;
+  }
   // GetCompetition returns a single competition configuration.
-  rpc GetCompetition(GetCompetitionRequest) returns (GetCompetitionResponse);
+  rpc GetCompetition(GetCompetitionRequest) returns (GetCompetitionResponse) {
+    option idempotency_level = NO_SIDE_EFFECTS;
+  }
   // GetCategory returns a single competition category.
-  rpc GetCategory(GetCategoryRequest) returns (GetCategoryResponse);
+  rpc GetCategory(GetCategoryRequest) returns (GetCategoryResponse) {
+    option idempotency_level = NO_SIDE_EFFECTS;
+  }
   // UpdateSport replaces the editable settings of a sport.
   rpc UpdateSport(UpdateSportRequest) returns (UpdateSportResponse);
   // UpdateCompetition replaces the editable settings of a competition.
@@ -33,10 +45,14 @@ service Manage {
   // nothing, which is what the preview shown before an apply is built from.
   rpc ApplyDefaults(ApplyDefaultsRequest) returns (ApplyDefaultsResponse);
   // ExportConfig returns the full import configuration as CSV.
-  rpc ExportConfig(ExportConfigRequest) returns (ExportConfigResponse);
+  rpc ExportConfig(ExportConfigRequest) returns (ExportConfigResponse) {
+    option idempotency_level = NO_SIDE_EFFECTS;
+  }
   // ListPendingImports lists the competitions that have calendar entries the
   // service skipped, with the date range those entries fall in.
-  rpc ListPendingImports(ListPendingImportsRequest) returns (ListPendingImportsResponse);
+  rpc ListPendingImports(ListPendingImportsRequest) returns (ListPendingImportsResponse) {
+    option idempotency_level = NO_SIDE_EFFECTS;
+  }
   // ReviewCompetitions decides a batch of competitions at once, which is what
   // working through the review queue is.
   rpc ReviewCompetitions(ReviewCompetitionsRequest) returns (ReviewCompetitionsResponse);

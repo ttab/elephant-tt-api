@@ -9,7 +9,9 @@ option go_package = "github.com/ttab/elephant-tt-api/eidos";
 service Tagger {
   // AnalyseDocument and return the generated meta document and the text
   // representatin of the document that was used for analysis.
-  rpc AnalyseDocument(AnalyseDocumentRequest) returns (AnalyseDocumentResponse);
+  rpc AnalyseDocument(AnalyseDocumentRequest) returns (AnalyseDocumentResponse) {
+    option idempotency_level = NO_SIDE_EFFECTS;
+  }
   // RegisterUsage is used to inform eidos when an external system has tagged a
   // piece of media with entities managed by eidos.
   rpc RegisterUsage(RegisterUsageRequest) returns (RegisterUsageResponse);

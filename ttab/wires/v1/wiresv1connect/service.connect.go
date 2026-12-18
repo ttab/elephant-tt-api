@@ -66,6 +66,7 @@ func NewRssFeedServiceClient(httpClient connect.HTTPClient, baseURL string, opts
 			httpClient,
 			baseURL+RssFeedServiceGetAllFeedsProcedure,
 			connect.WithSchema(rssFeedServiceMethods.ByName("GetAllFeeds")),
+			connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 			connect.WithClientOptions(opts...),
 		),
 		updateFeed: connect.NewClient[v1.UpdateFeedRequest, v1.UpdateFeedResponse](
@@ -123,6 +124,7 @@ func NewRssFeedServiceHandler(svc RssFeedServiceHandler, opts ...connect.Handler
 		RssFeedServiceGetAllFeedsProcedure,
 		svc.GetAllFeeds,
 		connect.WithSchema(rssFeedServiceMethods.ByName("GetAllFeeds")),
+		connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 		connect.WithHandlerOptions(opts...),
 	)
 	rssFeedServiceUpdateFeedHandler := connect.NewUnaryHandler(

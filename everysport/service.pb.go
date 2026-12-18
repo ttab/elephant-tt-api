@@ -3017,23 +3017,22 @@ const file_everysport_service_proto_rawDesc = "" +
 	"\fDefaultsTier\x12\x14\n" +
 	"\x10TIER_UNSPECIFIED\x10\x00\x12\x11\n" +
 	"\rTIER_CATEGORY\x10\x01\x12\x14\n" +
-	"\x10TIER_COMPETITION\x10\x022\xda\n" +
-	"\n" +
+	"\x10TIER_COMPETITION\x10\x022\x82\v\n" +
 	"\x06Manage\x12[\n" +
-	"\fManualImport\x12$.ttab.everysport.ManualImportRequest\x1a%.ttab.everysport.ManualImportResponse\x12U\n" +
+	"\fManualImport\x12$.ttab.everysport.ManualImportRequest\x1a%.ttab.everysport.ManualImportResponse\x12Z\n" +
 	"\n" +
-	"ListSports\x12\".ttab.everysport.ListSportsRequest\x1a#.ttab.everysport.ListSportsResponse\x12a\n" +
-	"\x0eListCategories\x12&.ttab.everysport.ListCategoriesRequest\x1a'.ttab.everysport.ListCategoriesResponse\x12g\n" +
-	"\x10ListCompetitions\x12(.ttab.everysport.ListCompetitionsRequest\x1a).ttab.everysport.ListCompetitionsResponse\x12O\n" +
-	"\bGetSport\x12 .ttab.everysport.GetSportRequest\x1a!.ttab.everysport.GetSportResponse\x12a\n" +
-	"\x0eGetCompetition\x12&.ttab.everysport.GetCompetitionRequest\x1a'.ttab.everysport.GetCompetitionResponse\x12X\n" +
-	"\vGetCategory\x12#.ttab.everysport.GetCategoryRequest\x1a$.ttab.everysport.GetCategoryResponse\x12X\n" +
+	"ListSports\x12\".ttab.everysport.ListSportsRequest\x1a#.ttab.everysport.ListSportsResponse\"\x03\x90\x02\x01\x12f\n" +
+	"\x0eListCategories\x12&.ttab.everysport.ListCategoriesRequest\x1a'.ttab.everysport.ListCategoriesResponse\"\x03\x90\x02\x01\x12l\n" +
+	"\x10ListCompetitions\x12(.ttab.everysport.ListCompetitionsRequest\x1a).ttab.everysport.ListCompetitionsResponse\"\x03\x90\x02\x01\x12T\n" +
+	"\bGetSport\x12 .ttab.everysport.GetSportRequest\x1a!.ttab.everysport.GetSportResponse\"\x03\x90\x02\x01\x12f\n" +
+	"\x0eGetCompetition\x12&.ttab.everysport.GetCompetitionRequest\x1a'.ttab.everysport.GetCompetitionResponse\"\x03\x90\x02\x01\x12]\n" +
+	"\vGetCategory\x12#.ttab.everysport.GetCategoryRequest\x1a$.ttab.everysport.GetCategoryResponse\"\x03\x90\x02\x01\x12X\n" +
 	"\vUpdateSport\x12#.ttab.everysport.UpdateSportRequest\x1a$.ttab.everysport.UpdateSportResponse\x12j\n" +
 	"\x11UpdateCompetition\x12).ttab.everysport.UpdateCompetitionRequest\x1a*.ttab.everysport.UpdateCompetitionResponse\x12a\n" +
 	"\x0eUpdateCategory\x12&.ttab.everysport.UpdateCategoryRequest\x1a'.ttab.everysport.UpdateCategoryResponse\x12^\n" +
-	"\rApplyDefaults\x12%.ttab.everysport.ApplyDefaultsRequest\x1a&.ttab.everysport.ApplyDefaultsResponse\x12[\n" +
-	"\fExportConfig\x12$.ttab.everysport.ExportConfigRequest\x1a%.ttab.everysport.ExportConfigResponse\x12m\n" +
-	"\x12ListPendingImports\x12*.ttab.everysport.ListPendingImportsRequest\x1a+.ttab.everysport.ListPendingImportsResponse\x12m\n" +
+	"\rApplyDefaults\x12%.ttab.everysport.ApplyDefaultsRequest\x1a&.ttab.everysport.ApplyDefaultsResponse\x12`\n" +
+	"\fExportConfig\x12$.ttab.everysport.ExportConfigRequest\x1a%.ttab.everysport.ExportConfigResponse\"\x03\x90\x02\x01\x12r\n" +
+	"\x12ListPendingImports\x12*.ttab.everysport.ListPendingImportsRequest\x1a+.ttab.everysport.ListPendingImportsResponse\"\x03\x90\x02\x01\x12m\n" +
 	"\x12ReviewCompetitions\x12*.ttab.everysport.ReviewCompetitionsRequest\x1a+.ttab.everysport.ReviewCompetitionsResponseB,Z*github.com/ttab/elephant-tt-api/everysportb\x06proto3"
 
 var (

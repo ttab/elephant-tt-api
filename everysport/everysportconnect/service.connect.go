@@ -126,36 +126,42 @@ func NewManageClient(httpClient connect.HTTPClient, baseURL string, opts ...conn
 			httpClient,
 			baseURL+ManageListSportsProcedure,
 			connect.WithSchema(manageMethods.ByName("ListSports")),
+			connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 			connect.WithClientOptions(opts...),
 		),
 		listCategories: connect.NewClient[everysport.ListCategoriesRequest, everysport.ListCategoriesResponse](
 			httpClient,
 			baseURL+ManageListCategoriesProcedure,
 			connect.WithSchema(manageMethods.ByName("ListCategories")),
+			connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 			connect.WithClientOptions(opts...),
 		),
 		listCompetitions: connect.NewClient[everysport.ListCompetitionsRequest, everysport.ListCompetitionsResponse](
 			httpClient,
 			baseURL+ManageListCompetitionsProcedure,
 			connect.WithSchema(manageMethods.ByName("ListCompetitions")),
+			connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 			connect.WithClientOptions(opts...),
 		),
 		getSport: connect.NewClient[everysport.GetSportRequest, everysport.GetSportResponse](
 			httpClient,
 			baseURL+ManageGetSportProcedure,
 			connect.WithSchema(manageMethods.ByName("GetSport")),
+			connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 			connect.WithClientOptions(opts...),
 		),
 		getCompetition: connect.NewClient[everysport.GetCompetitionRequest, everysport.GetCompetitionResponse](
 			httpClient,
 			baseURL+ManageGetCompetitionProcedure,
 			connect.WithSchema(manageMethods.ByName("GetCompetition")),
+			connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 			connect.WithClientOptions(opts...),
 		),
 		getCategory: connect.NewClient[everysport.GetCategoryRequest, everysport.GetCategoryResponse](
 			httpClient,
 			baseURL+ManageGetCategoryProcedure,
 			connect.WithSchema(manageMethods.ByName("GetCategory")),
+			connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 			connect.WithClientOptions(opts...),
 		),
 		updateSport: connect.NewClient[everysport.UpdateSportRequest, everysport.UpdateSportResponse](
@@ -186,12 +192,14 @@ func NewManageClient(httpClient connect.HTTPClient, baseURL string, opts ...conn
 			httpClient,
 			baseURL+ManageExportConfigProcedure,
 			connect.WithSchema(manageMethods.ByName("ExportConfig")),
+			connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 			connect.WithClientOptions(opts...),
 		),
 		listPendingImports: connect.NewClient[everysport.ListPendingImportsRequest, everysport.ListPendingImportsResponse](
 			httpClient,
 			baseURL+ManageListPendingImportsProcedure,
 			connect.WithSchema(manageMethods.ByName("ListPendingImports")),
+			connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 			connect.WithClientOptions(opts...),
 		),
 		reviewCompetitions: connect.NewClient[everysport.ReviewCompetitionsRequest, everysport.ReviewCompetitionsResponse](
@@ -347,36 +355,42 @@ func NewManageHandler(svc ManageHandler, opts ...connect.HandlerOption) (string,
 		ManageListSportsProcedure,
 		svc.ListSports,
 		connect.WithSchema(manageMethods.ByName("ListSports")),
+		connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 		connect.WithHandlerOptions(opts...),
 	)
 	manageListCategoriesHandler := connect.NewUnaryHandler(
 		ManageListCategoriesProcedure,
 		svc.ListCategories,
 		connect.WithSchema(manageMethods.ByName("ListCategories")),
+		connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 		connect.WithHandlerOptions(opts...),
 	)
 	manageListCompetitionsHandler := connect.NewUnaryHandler(
 		ManageListCompetitionsProcedure,
 		svc.ListCompetitions,
 		connect.WithSchema(manageMethods.ByName("ListCompetitions")),
+		connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 		connect.WithHandlerOptions(opts...),
 	)
 	manageGetSportHandler := connect.NewUnaryHandler(
 		ManageGetSportProcedure,
 		svc.GetSport,
 		connect.WithSchema(manageMethods.ByName("GetSport")),
+		connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 		connect.WithHandlerOptions(opts...),
 	)
 	manageGetCompetitionHandler := connect.NewUnaryHandler(
 		ManageGetCompetitionProcedure,
 		svc.GetCompetition,
 		connect.WithSchema(manageMethods.ByName("GetCompetition")),
+		connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 		connect.WithHandlerOptions(opts...),
 	)
 	manageGetCategoryHandler := connect.NewUnaryHandler(
 		ManageGetCategoryProcedure,
 		svc.GetCategory,
 		connect.WithSchema(manageMethods.ByName("GetCategory")),
+		connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 		connect.WithHandlerOptions(opts...),
 	)
 	manageUpdateSportHandler := connect.NewUnaryHandler(
@@ -407,12 +421,14 @@ func NewManageHandler(svc ManageHandler, opts ...connect.HandlerOption) (string,
 		ManageExportConfigProcedure,
 		svc.ExportConfig,
 		connect.WithSchema(manageMethods.ByName("ExportConfig")),
+		connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 		connect.WithHandlerOptions(opts...),
 	)
 	manageListPendingImportsHandler := connect.NewUnaryHandler(
 		ManageListPendingImportsProcedure,
 		svc.ListPendingImports,
 		connect.WithSchema(manageMethods.ByName("ListPendingImports")),
+		connect.WithIdempotency(connect.IdempotencyNoSideEffects),
 		connect.WithHandlerOptions(opts...),
 	)
 	manageReviewCompetitionsHandler := connect.NewUnaryHandler(

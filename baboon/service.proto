@@ -9,7 +9,9 @@ option go_package = "github.com/ttab/elephant-tt-api/baboon";
 service Assets {
   rpc StoreFont(StoreFontRequest) returns (StoreFontResponse);
   rpc GetFonts(GetFontsRequest) returns (GetFontsResponse);
-  rpc ListFonts(ListFontsRequest) returns (ListFontsResponse);
+  rpc ListFonts(ListFontsRequest) returns (ListFontsResponse) {
+    option idempotency_level = NO_SIDE_EFFECTS;
+  }
   rpc DeleteFont(DeleteFontRequest) returns (DeleteFontResponse);
   rpc StoreICCProfile(StoreICCProfileRequest) returns (StoreICCProfileResponse);
   rpc ListICCProfiles(ListICCProfilesRequest) returns (ListICCProfilesResponse);
@@ -19,16 +21,22 @@ service Print {
   rpc RenderArticle(RenderArticleRequest) returns (RenderArticleResponse);
   rpc GetEditableArchive(GetEditableArchiveRequest) returns (GetEditableArchiveResponse);
   // LayoutPreview is used by the CLI tool to do preview rendering.
-  rpc LayoutPreview(LayoutPreviewRequest) returns (LayoutPreviewResponse);
+  rpc LayoutPreview(LayoutPreviewRequest) returns (LayoutPreviewResponse) {
+    option idempotency_level = NO_SIDE_EFFECTS;
+  }
   rpc CreateFlow(CreateFlowRequest) returns (CreateFlowResponse);
   rpc CopyArticleToFlow(CopyArticleToFlowRequest) returns (CopyArticleToFlowResponse);
-  rpc GetScribusInfo(GetScribusInfoRequest) returns (GetScribusInfoResponse);
+  rpc GetScribusInfo(GetScribusInfoRequest) returns (GetScribusInfoResponse) {
+    option idempotency_level = NO_SIDE_EFFECTS;
+  }
   // GetRenderedArticles allows a client to consume and download all finished renders.
   rpc GetRenderedArticles(GetRenderedArticlesRequest) returns (GetRenderedArticlesResponse);
   // SetHypenation allows clients to set custom hypenation for a word.
   rpc SetHypenation(SetHypenationRequest) returns (SetHypenationResponse);
   // ListHypenations is used to list words in the hypenation dictionary.
-  rpc ListHypenations(ListHypenationsRequest) returns (ListHypenationsResponse);
+  rpc ListHypenations(ListHypenationsRequest) returns (ListHypenationsResponse) {
+    option idempotency_level = NO_SIDE_EFFECTS;
+  }
   // RemoveHypenation is used to remove a custom hypenation for a word.
   rpc RemoveHypenation(RemoveHypenationRequest) returns (RemoveHypenationResponse);
 }
