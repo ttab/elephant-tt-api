@@ -4,6 +4,13 @@ Everything from v0.5.0 onwards is documented here; earlier releases are not
 reconstructed. The entries are derived from the release tags, and the linked
 pull requests hold the detail.
 
+## [v0.9.2] - 2026-12-18
+
+- Every method that only reads is marked `idempotency_level =
+  NO_SIDE_EFFECTS`, so a client can tell reads from writes, and a Connect
+  handler accepts those unary calls over HTTP GET. See
+  [working in this repo](README.md#working-in-this-repo). (#46)
+
 ## [v0.9.1] - 2026-12-17
 
 - Dependency upgrades: connect to v1.21.1, elephant-api to v0.35.3 and mage to
